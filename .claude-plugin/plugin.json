@@ -1,0 +1,10 @@
+{
+  "name": "opentext-agent-builder",
+  "version": "0.1.0",
+  "description": "Conversationally design and generate OpenText Agentic Genome Library-style AI agent instructions.",
+  "author": {
+    "name": "hwang2"
+  },
+  "homepage": "https://github.com/harry720320/opentext-agent-builder",
+  "repository": "https://github.com/harry720320/opentext-agent-builder"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "opentext-agent-builder-dev",
+  "description": "Development marketplace for the opentext-agent-builder plugin.",
+  "owner": {
+    "name": "hwang2"
+  },
+  "plugins": [
+    {
+      "name": "opentext-agent-builder",
+      "description": "Conversationally design and generate OpenText Agentic Genome Library-style AI agent instructions.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "hwang2"
+      }
+    }
+  ]
+}
